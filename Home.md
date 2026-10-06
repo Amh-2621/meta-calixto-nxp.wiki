@@ -13,7 +13,7 @@ This Wiki Page will guide you through the following:
 
 <Company> supports the following Products on Yocto:
 
-* [[imx8mp-optima-som]]
+* [[imx8mp‐optima‐som]]
 
 Visit the website to explore all the features of our products:
 
