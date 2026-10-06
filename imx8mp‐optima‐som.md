@@ -4,7 +4,7 @@
 
 | Yocto     | Host           |
 | --------- | -------------- |
-| Scarthgap | `Ubuntu 20.04` |
+| Wrynose | `Ubuntu 22.04` |
 
 > Please ensure you have git installed in your host machine.
 
@@ -54,8 +54,8 @@ repo init -u https://github.com/<org>/<manifest-repo> -b <branch> -m <manifest>.
 
 | `machine`          | Description                |
 | ------------------ | -------------------------- |
-| `<machine-name-1>` | i.MX93, 512MB RAM, SOM     |
-| `<machine-name-2>` | i.MX93, 1GB RAM, SOM       |
+| `imx8mp-optima-1gb` | i.MX8MP Processor, 1GB LPDDR4 RAM, Optima SOM Family     |
+| `imx8mp-optima-2gb` | i.MX8MP Processor, 2GB LPDDR4 RAM, Optima SOM Family     |
 
 > Configure the `distro` and `machine`. Create a build directory
 
@@ -70,6 +70,15 @@ DISTRO=<distro> MACHINE=<machine> source <setup-script>.sh -b build_dir
 ```
 source setup-environment build_dir
 ```
+> [!Note]
+> Select image from the table and use it in the following commands.
+
+| `image`          | Description                |
+| ------------------ | -------------------------- |
+| `calixto-image-minimal` | A small image that only allows a device to boot     |
+| `calixto-image-core` | An i.MX image with i.MX test applications to be used for Wayland backends     |
+| `calixto-image-multimedia` | Builds an i.MX image with a GUI without any Qt content    |
+| `calixto-image-full` | Builds an open source Qt 6 image with Machine Learning features     |
 
 > Run bitbake command to start build
 
@@ -112,4 +121,4 @@ ls /home/${USER}/<workdir>/<build_dir>/tmp/deploy/images/<machine>
 
 Go Back to [HOME](https://github.com/<org>/<repo>/wiki)
 
-**Company Name - 2026**
+**Calixto Systems - 2026**
