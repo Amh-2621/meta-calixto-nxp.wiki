@@ -89,7 +89,7 @@ bitbake <image>
 ## 4. Output Image Location
 
 ```
-ls /home/${USER}/<workdir>/<build_dir>/tmp/deploy/images/<machine>
+ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine> 
 ```
 
 ## 5. Booting
@@ -105,7 +105,7 @@ ls /home/${USER}/<workdir>/<build_dir>/tmp/deploy/images/<machine>
 
 > Follow steps in link to create bootable SD Card
 
-- [SD Card Creation](https://github.com/<org>/<repo>/wiki/<sd-card-page>)
+- [SD Card Creation](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
 
 ## 7. **Board power up and booting**
 
