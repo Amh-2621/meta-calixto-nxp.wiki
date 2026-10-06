@@ -33,15 +33,28 @@ export PATH=~/bin:$PATH
 > Create a work directory
 
 ```
-mkdir my-yocto-bsp && cd my-yocto-bsp
+mkdir calixto-yocto-bsp && cd calixto-yocto-bsp
 ```
 
 > Install the BSP repo
 
 ```
-repo init -u https://github.com/<org>/<manifest-repo> -b <branch> -m <manifest>.xml
+repo init -u https://github.com/Amh-2621/calixto-manifest.git -b wrynose -m cs-imx-6.18.20-2.0.0.xml
+
 ```
 
+> Download the Yocto Project Layers
+
+```
+repo sync
+
+```
+> Install packages required for building the images
+
+```
+sudo ./install_prerequisites.sh 
+
+```
 ## 2. Create the build directory
 
 > [!NOTE]
