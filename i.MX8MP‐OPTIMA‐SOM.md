@@ -123,7 +123,7 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 ## 7. **Board power up and booting**
 
 - Insert **SD Card** on SD card **J8** connector
-- Connect **12V DC** power supply to **J1** connector
+- Connect **12V DC** power supply to **J25** connector
 
 ## 8. **Root File System Login details**
 
@@ -132,6 +132,6 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 
 ---
 
-Go Back to [HOME](https://github.com/<org>/<repo>/wiki)
+Go Back to [HOME](https://github.com/Amh-2621/meta-calixto-nxp/wiki)
 
 **Calixto Systems - 2026**
