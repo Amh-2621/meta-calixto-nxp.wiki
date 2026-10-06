@@ -13,9 +13,7 @@ This Wiki Page will guide you through the following:
 
 <Company> supports the following Products on Yocto:
 
-- [PRODUCT-ONE](https://github.com/<org>/<repo>/wiki/PRODUCT-ONE)
-- [PRODUCT-TWO](https://github.com/<org>/<repo>/wiki/PRODUCT-TWO)
-- [PRODUCT-THREE](https://github.com/<org>/<repo>/wiki/PRODUCT-THREE)
+* [[imx8mp-optima-som]]
 
 Visit the website to explore all the features of our products:
 
