@@ -96,10 +96,10 @@ ls /home/${USER}/<workdir>/<build_dir>/tmp/deploy/images/<machine>
 
 | Components                | Images                      |
 | ------------------------- | --------------------------- |
-| Example of **Bootloader** | `imx-boot-<machine>-sd.bin` |
-| Example of **kernel**     | `Image--<version>.bin`      |
-| Example of **dtb**        | `<board>.dtb`               |
-| Example of **rootfs**     | `<image>.rootfs.tar.zst`    |
+| Example of **Bootloader** | `imx-boot-imx8mp-calixto-optima_2gb-sd.bin-flash_evk` |
+| Example of **kernel**     | `Image--6.18.20+git0+75ab78417e-r0-imx8mp-calixto-optima_2gb-20260916073158.bin`      |
+| Example of **dtb**        | `imx8mp-calixto-optima.dtb`               |
+| Example of **rootfs**     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261001045810.tar.zst`    |
 
 ## 6. SD Card preparation
 
