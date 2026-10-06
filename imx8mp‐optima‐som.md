@@ -73,7 +73,7 @@ sudo ./install_prerequisites.sh
 > Configure the `distro` and `machine`. Create a build directory
 
 ```
-DISTRO=<distro> MACHINE=<machine> source <setup-script>.sh -b build_dir
+DISTRO=<distro> MACHINE=<machine> source calixto-setup-release.sh -b build_dir
 ```
 
 ## 3. Build an Image
