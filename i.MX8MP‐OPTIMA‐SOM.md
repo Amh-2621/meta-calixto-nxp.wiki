@@ -67,8 +67,8 @@ sudo ./install_prerequisites.sh
 
 | `machine`          | Description                |
 | ------------------ | -------------------------- |
-| `imx8mp-optima-1gb` | i.MX8MP Processor, 1GB LPDDR4 RAM, Optima SOM Family     |
-| `imx8mp-optima-2gb` | i.MX8MP Processor, 2GB LPDDR4 RAM, Optima SOM Family     |
+| `imx8mp-calixto-optima_2gb` | i.MX8MP Processor, 2GB LPDDR4 RAM, Optima SOM Family     |
+| `imx8mp-calixto-optima_4gb` | i.MX8MP Processor, 4GB LPDDR4 RAM, Optima SOM Family     |
 
 > Configure the `distro` and `machine`. Create a build directory
 
