@@ -120,11 +120,18 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 An OS image can be flashed to an SD card using one of two primary methods: directly flashing a pre-built .wic image, or manually partitioning the SD card and writing individual components (bootloader, kernel, and rootfs).
 
 ### 6.1 Flashing wic image 
-> Copy the wic.zst image file in a directory and run the below command. 
+> Copy the wic.zst image file in a directory and run the below command.
+
+```
+lsblk
+```
+> This is to identify the list block devices assigned to the SD/MMC card. Eg: The device node assigned is /dev/sdb (a block is 1024 Bytes).
 
 ```
 zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
 ```
+> [!NOTE]
+> Make sure that the device node is correct for the SD/MMC card. Otherwise, it may damage your operating system or data on your computer.
 ### 6.2 SD Card Partition and Flash
 > Follow steps in link to partition SD Card and flash the images
 
