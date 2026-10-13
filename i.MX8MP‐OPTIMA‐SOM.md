@@ -126,6 +126,7 @@ An OS image can be flashed to an SD card using one of two primary methods: direc
 lsblk
 ```
 > Eg: The device node assigned is /dev/sdb (a block is 1024 Bytes).
+
 > Copy the wic.zst image in a directory and run the below command
 
 ```
