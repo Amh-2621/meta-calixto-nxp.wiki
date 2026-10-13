@@ -112,14 +112,23 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 | Example of **Bootloader** | `imx-boot-imx8mp-calixto-optima_2gb-sd.bin-flash_evk` |
 | Example of **kernel**     | `Image--6.18.20+git0+75ab78417e-r0-imx8mp-calixto-optima_2gb-20260916073158.bin`      |
 | Example of **dtb**        | `imx8mp-calixto-optima.dtb`               |
-| Example of **rootfs**     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261001045810.tar.zst`    |
+| Example of **rootfs.tar** image     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261001045810.tar.zst`    |
+| Example of **rootfs.wic** image     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261009070955.wic.zst`    |
 
-## 6. SD Card preparation
+## 6. Image Flashing
 
-> Follow steps in link to create bootable SD Card
+An OS image can be flashed to an SD card using one of two primary methods: directly flashing a pre-built .wic image, or manually partitioning the SD card and writing individual components (bootloader, kernel, and rootfs).
+
+### 6.1 Flashing wic image 
+> Copy the wic.zst image file in a directory and run the below command. 
+
+```
+zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
+```
+### 6.2 SD Card Partition and Flash
+> Follow steps in link to partition SD Card and flash the images
 
 - [SD Card Creation](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
-
 ## 7. **Board power up and booting**
 
 - Insert **SD Card** on SD card **J8** connector
