@@ -39,7 +39,7 @@ mkdir calixto-yocto-bsp && cd calixto-yocto-bsp
 > Install the BSP repo
 
 ```
-repo init -u https://github.com/Amh-2621/calixto-manifest.git -b wrynose -m cs-imx-6.18.20-2.0.0.xml
+repo init -u https://github.com/eaglelinuxplatform/calixto-manifest.git -b wrynose -m cs-imx-6.18.20-2.0.0.xml
 
 ```
 
