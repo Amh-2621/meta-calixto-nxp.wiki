@@ -138,6 +138,7 @@ zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
 - [eMMC FLashing](https://github.com/nvce-clx/EMMC-FLASHING-NXP/wiki)
 ## 7. **Board power up and booting**
 
+Set the respective boot mode and power up the board
 - Insert **SD Card** on SD card **J5** connector
 - Connect **12V DC** power supply to **J1** connector
 
