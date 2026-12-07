@@ -67,8 +67,8 @@ sudo ./install_prerequisites.sh
 
 | `machine`          | Description                |
 | ------------------ | -------------------------- |
-| `imx8mp-calixto-optima_2gb` | i.MX8MP Processor, 2GB LPDDR4 RAM, Optima SOM Family     |
-| `imx8mp-calixto-optima_4gb` | i.MX8MP Processor, 4GB LPDDR4 RAM, Optima SOM Family     |
+| `imx95-calixto-optima_2gb` | i.MX95 Processor, 2GB LPDDR4x RAM, Optima SOM Family     |
+| `imx95-calixto-optima_4gb` | i.MX95 Processor, 4GB LPDDR4x RAM, Optima SOM Family     |
 
 > Configure the `distro` and `machine`. Create a build directory
 
@@ -109,11 +109,11 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 
 | Components                | Images                      |
 | ------------------------- | --------------------------- |
-| Example of **Bootloader** | `imx-boot-imx8mp-calixto-optima_2gb-sd.bin-flash_evk` |
-| Example of **kernel**     | `Image--6.18.20+git0+75ab78417e-r0-imx8mp-calixto-optima_2gb-20260916073158.bin`      |
-| Example of **dtb**        | `imx8mp-calixto-optima.dtb`               |
-| Example of **rootfs.tar** image     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261001045810.tar.zst`    |
-| Example of **rootfs.wic** image     | `calixto-image-full-imx8mp-calixto-optima_2gb.rootfs-20261009070955.wic.zst`    |
+| Example of **Bootloader** | `imx-boot-imx95-calixto-optima_2gb-sd.bin-flash_all` |
+| Example of **kernel**     | `Image--6.18.20+git0+709ac10ee3-r0-imx95-calixto-optima_2gb-20261204063042.bin`      |
+| Example of **dtb**        | `imx95-calixto-optima.dtb`               |
+| Example of **rootfs.tar** image     | `calixto-image-full-imx95-calixto-optima_2gb.rootfs-20261204063042.tar.zst`    |
+| Example of **rootfs.wic** image     | `calixto-image-full-imx95-calixto-optima_2gb.rootfs-20261204063042.wic.zst`    |
 
 ## 6. Image Flashing
 
@@ -138,8 +138,8 @@ zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
 - [SD Card Creation](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
 ## 7. **Board power up and booting**
 
-- Insert **SD Card** on SD card **J8** connector
-- Connect **12V DC** power supply to **J25** connector
+- Insert **SD Card** on SD card **J5** connector
+- Connect **12V DC** power supply to **J1** connector
 
 ## 8. **Root File System Login details**
 
@@ -148,6 +148,6 @@ zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
 
 ---
 
-Go Back to [HOME](https://github.com/Amh-2621/meta-calixto-nxp/wiki)
+Go Back to [HOME](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki)
 
 **Calixto Systems - 2026**
