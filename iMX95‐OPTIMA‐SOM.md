@@ -117,9 +117,9 @@ ls /home/${USER}/calixto-yocto-bsp/<build_dir>/tmp/deploy/images/<machine>
 
 ## 6. Image Flashing
 
-An OS image can be flashed to an SD card using one of two primary methods: directly flashing a pre-built .wic image, or manually partitioning the SD card and writing individual components (bootloader, kernel, and rootfs).
+An OS image can be flashed to an SD card or eMMC based on requirement. Below given are methods to flash to respective storage devices.
 
-### 6.1 Flashing wic image 
+### 6.1 Flashing image to SD Card
 > Copy the wic.zst image in a directory. Insert the SD card into your host system and list all block devices to determine its assigned node:
 
 ```
@@ -132,10 +132,10 @@ zstdcat <image_name>.wic.zst | sudo dd of=/dev/sd<partition> bs=1M conv=fsync
 ```
 > [!NOTE]
 > Make sure that the device node is correct for the SD/MMC card. Otherwise, it may damage your operating system or data on your computer.
-### 6.2 SD Card Partition and Flash
-> Follow steps in link to partition SD Card and flash the images
+### 6.2 Flashing image to eMMC
+> Follow steps in link to flash the image to eMMC
 
-- [SD Card Creation](https://github.com/eaglelinuxplatform/meta-calixto-nxp/wiki/Create-SD-Card-Steps)
+- [eMMC FLashing](https://github.com/nvce-clx/EMMC-FLASHING-NXP/wiki)
 ## 7. **Board power up and booting**
 
 - Insert **SD Card** on SD card **J5** connector
